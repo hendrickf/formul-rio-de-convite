@@ -40,4 +40,4 @@ Ao longo do tempo, irei refatorar e adicionar novas funcionalidades.
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seuusuario/nome-do-repo.git
+   git clone https://github.com/hendrickf/formulario-de-convite
