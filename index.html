@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de convite</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <forms>
+        <div>
+            <h1 class="heading-md text-heading">Crie seu convite</h1>
+        </div>
+        <section class="sobre-evento">
+            <div class="titulo-sobre-evento">
+                <img src="/assets/icons/calendar.svg" alt="ícone de calendário">
+                <h2 class="heading-sm text-heading">Sobre o evento</h2>
+            </div>
+            <form action="" method="get" id="sobre-evento">
+                <div class="titulo-evento">
+                    <label class="body-sm-regular text-body">Título</label>
+                    <input type="text" id="title" placeholder="Nome do evento" required
+                        class="body-md-regular input-placeholder">
+                </div>
+
+                <div class="data-evento">
+                    <div class="data-evento-inicio">
+                        <label class="body-sm-regular text-body">Início</label>
+                        <input type="datetime-local" class="body-md-regular input-placeholder">
+                    </div>
+                    <div class="data-evento-fim">
+                        <label class="body-sm-regular text-body">Fim</label>
+                        <input type="datetime-local" class="body-md-regular input-placeholder">
+                    </div>
+                </div>
+
+                <div class="tipo-evento">
+                    <!-- Componente do seletor -->
+                    <div class="seletor-formato">
+                        <!-- Essa label não foi gerada pelo ChatGPT -->
+                        <label class="body-sm-regular text-body">Tipo</label>
+                        <!-- Inputs escondidos que controlam a seleção -->
+                        <input type="radio" name="formato" id="presencial" checked>
+                        <input type="radio" name="formato" id="online">
+
+                        <!-- Caixa com os botões e o fundo deslizante -->
+                        <div class="caixa-opcoes">
+                            <!-- Botão "Presencial" -->
+                            <label class="botao-opcao" for="presencial">
+                                <img src="/assets/icons/building-2.svg" alt="ícone de prédio"> Presencial
+                            </label>
+
+                            <!-- Botão "Online" -->
+                            <label class="botao-opcao" for="online">
+                                <img src="/assets/icons/video.svg" alt="ícone de câmera"> Online
+                            </label>
+
+                            <!-- Fundo que desliza entre as opções -->
+                            <div class="indicador-selecao"></div>
+                        </div>
+                    </div>
+
+                    <div class="endereco-evento">
+                        <label class="body-sm-regular text-body">Local</label>
+                        <input type="text" placeholder="Link ou endereço" class="body-md-regular input-placeholder">
+                    </div>
+                </div>
+
+                <div class="detalhes-evento">
+                    <label class="body-sm-regular text-body">Descrição</label>
+                    <textarea placeholder="Escreva sobre os detalhes do evento"
+                        class="body-md-regular input-placeholder"></textarea>
+                </div>
+            </form>
+        </section>
+
+        <section class="personalizacao">
+            <div>
+                <img src="/assets/icons/paintbrush-vertical.svg" alt="ícone de pincel">
+                <h2 class="heading-sm text-heading">Personalização</h2>
+            </div>
+
+            <div class="cores-personalizacao">
+                <label class="body-sm-regular text-body">Cor principal</label>
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+                <input type="radio">
+            </div>
+
+            <div class="tema-personalizacao">
+                <div class="tema">
+                    <img src="/assets/imagens/aniversario.png" alt="">
+                    <label class="body-sm-regular text-body">Aniversário</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/infantil.png" alt="">
+                    <label class="body-sm-regular text-body">Infantil</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/formatura.png" alt="">
+                    <label class="body-sm-regular text-body">Formatura</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/casamento.png" alt="">
+                    <label class="body-sm-regular text-body">Casamento</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/cha-de-bebe.png" alt="">
+                    <label class="body-sm-regular text-body">Chá de bebê</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/cha-de-penela.png" alt="">
+                    <label class="body-sm-regular text-body">Chá de panela</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/carnaval.png" alt="">
+                    <label class="body-sm-regular text-body">Carnaval</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/pascoa.png" alt="">
+                    <label class="body-sm-regular text-body">Páscoa</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/sao-joao.png" alt="">
+                    <label class="body-sm-regular text-body">São João</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/halloween.png" alt="">
+                    <label class="body-sm-regular text-body">Halloween</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/natal.png" alt="">
+                    <label class="body-sm-regular text-body">Natal</label>
+                </div>
+                <div class="tema">
+                    <img src="/assets/imagens/outro.png" alt="">
+                    <label class="body-sm-regular text-body">Outro</label>
+                </div>
+            </div>
+
+            <div class="estilo-personalizacao">
+                <label class="body-sm-regular text-body">Estilo</label>
+                <div>
+                    <input type="radio" name="estilo" id="escuro">
+                    <input type="radio" name="estilo" id="claro">
+
+                    <div>
+                        <div></div>
+                        <label>Escuro</label>
+                        <label>Claro</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="capa-personalizacao">
+                <label class="body-sm-regular text-body">Foto de capa</label>
+                <div class="arquivo-capa-personalizacao">
+                    <input type="file">
+                </div>
+            </div>
+        </section>
+
+        <section class="dados-contato">
+            <div>
+                <img src="assets/icons/contact.svg" alt="">
+                <h2 class="heading-sm text-heading">Dados para contato</h2>
+            </div>
+            <div class="nome-dados">
+                <label class="body-sm-regular text-body">Nome</label>
+                <input type="text" placeholder="Nome completo" required>
+            </div>
+            <div class="contato-dados">
+                <div>
+                    <label class="body-sm-regular text-body">E-mail</label>
+                    <input type="email" placeholder="exemplo@exemplo.com">
+                </div>
+                <div>
+                    <label class="body-sm-regular text-body">Telefone</label>
+                    <input type="tel" placeholder="(99) 99999-9999">
+                </div>
+            </div>
+        </section>
+
+        <footer class="termos-privacidade">
+            <div class="verificacao-termos">
+                <input type="checkbox">
+                <p class="body-sm-regular text-body">Li e concordo com os <strong class="brand-light">Termos e
+                        Condições</strong> e com a <strong class="brand-light">Política de
+                        Privacidade</strong></p>
+            </div>
+            <div class="verificacao-termos">
+                <input type="checkbox">
+                <p class="body-sm-regular text-body">Aceito receber atualizações e promoções por e-mail</p>
+            </div>
+            <div class="verificacao-termos">
+                <input type="checkbox">
+                <p class="body-sm-regular text-body">Aceito receber atualizações e promoções por SMS</p>
+            </div>
+            <div>
+                <button>
+                    <img src="assets/icons/ticket.svg" alt="">
+                    <p>Gerar convite</p>
+                </button>
+            </div>
+        </footer>
+    </forms>
+</body>
+
+</html>

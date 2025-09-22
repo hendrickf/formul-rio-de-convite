@@ -1,0 +1,328 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* CORES */
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
+  --purple: #b259ff;
+  --fuschia: #ff59f9;
+  --pink: #ff598b;
+  --orange: #ff8b59;
+  --yellow: #ffcd59;
+  --lime: #e1ff59;
+  --green: #59ff91;
+  --cyan: #59fff9;
+  --navy: #6a59ff;
+  --danger: #ff5959;
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
+  --input-placeholder: #869198;
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
+  --text-body: #c8cdd0;
+  --text-heading: #f9f9f9;
+
+  --leckerli-one: "Leckerli One", serif;
+  --baloo: "Baloo 2", serif;
+  --open-sans: "Open Sans", serif;
+
+  --logo: 400 40px var(--leckerli-one);
+  --heading-md: 700 28px var(--baloo);
+  --heading-sm: 700 18px var(--baloo);
+  --body-md-semibold: 600 16px var(--open-sans);
+  --body-sm-semibold: 600 14px var(--open-sans);
+  --body-xs-semibold: 600 12px var(--open-sans);
+  --body-md-regular: 400 16px var(--open-sans);
+  --body-sm-regular: 400 14px var(--open-sans);
+  --body-xs-regular: 400 12px var(--open-sans);
+}
+
+.brand-light {
+  color: var(--brand-light);
+}
+
+.brand-mid {
+  color: var(--brand-mid);
+}
+
+.brand-dark {
+  color: var(--brand-dark);
+}
+
+.purple {
+  color: var(--purple);
+}
+
+.fuschia {
+  color: var(--fuschia);
+}
+
+.pink {
+  color: var(--pink);
+}
+
+.orange {
+  color: var(--orange);
+}
+
+.yellow {
+  color: var(--yellow);
+}
+
+.lime {
+  color: var(--lime);
+}
+
+.green {
+  color: var(--green);
+}
+
+.cyan {
+  color: var(--cyan);
+}
+
+.navy {
+  color: var(--navy);
+}
+
+.danger {
+  color: var(--danger);
+}
+
+.input-base {
+  color: var(--input-base);
+}
+
+.input-stroke {
+  color: var(--input-stroke);
+}
+
+.input-placeholder {
+  color: var(--input-placeholder);
+}
+
+.shape-background {
+  color: var(--shape-background);
+}
+
+.shape-body {
+  color: var(--shape-body);
+}
+
+.shape-button {
+  color: var(--shape-button);
+}
+
+.shape-hover {
+  color: var(--shape-hover);
+}
+
+.text-body {
+  color: var(--text-body);
+}
+
+.text-heading {
+  color: var(--text-heading);
+}
+
+.logo {
+  font: var(--logo);
+}
+
+.heading-md {
+  font: var(--heading-md);
+}
+
+.heading-sm {
+  font: var(--heading-sm);
+}
+
+.body-md-semibold {
+  font: var(--body-md-semibold);
+}
+
+.body-sm-semibold {
+  font: var(--body-sm-semibold);
+}
+
+.body-xs-semibold {
+  font: var(--body-xs-regular);
+}
+
+.body-md-regular {
+  font: var(--body-md-regular);
+}
+
+.body-sm-regular {
+  font: var(--body-sm-regular);
+}
+
+.body-xs-regular {
+  font: var(--body-xs-regular);
+}
+
+body {
+  display: inline-flex;
+  padding: 20px 20px 0px 20px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  border-radius: 20px;
+  background-color: var(--shape-background);
+}
+
+forms {
+  display: flex;
+  width: 560px;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.sobre-evento {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  align-self: stretch;
+}
+
+#sobre-evento {
+  display: flex;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 16px;
+  align-self: stretch;
+  flex-wrap: wrap;
+}
+
+.titulo-sobre-evento {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.titulo-evento {
+  display: flex;
+  width: 560px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.data-evento {
+  display: flex;
+  width: 272px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tipo-evento {
+  display: flex;
+  width: 272px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+/* GERADO PELO CHATGPT */
+
+/* Estilo geral do seletor */
+.seletor-formato {
+  font-family: sans-serif;
+  display: inline-block;
+}
+
+/* Caixa que envolve os botões "Presencial" e "Online" */
+.caixa-opcoes {
+  display: flex;
+  border: 2px solid #555; /* Borda da caixa */
+  border-radius: 10px; /* Cantos arredondados */
+  overflow: hidden; /* Esconde o que sair da caixa */
+  width: 220px;
+  position: relative; /* Permite usar elementos posicionados dentro */
+  background-color: #222; /* Cor de fundo */
+}
+
+/* Esconde os inputs do tipo radio */
+.caixa-opcoes input[type="radio"] {
+  display: none;
+}
+
+/* Estilo dos botões de seleção */
+.botao-opcao {
+  flex: 1; /* Ocupa metade da caixa */
+  text-align: center; /* Centraliza o texto */
+  padding: 10px;
+  cursor: pointer; /* Cursor de mãozinha ao passar o mouse */
+  z-index: 1; /* Fica acima do slider */
+  display: flex;
+  align-items: center; /* Alinha verticalmente */
+  justify-content: center; /* Alinha horizontalmente */
+  gap: 6px; /* Espaço entre ícone e texto */
+  font-size: 14px;
+  color: #999; /* Cor do texto padrão */
+}
+
+/* Fundo deslizante que mostra qual opção está selecionada */
+.indicador-selecao {
+  position: absolute; /* Posição absoluta dentro da caixa */
+  top: 0;
+  bottom: 0;
+  width: 50%; /* Ocupa metade da largura */
+  background-color: #444; /* Cor do slider */
+  border-radius: 8px;
+  transition: all 0.3s ease; /* Transição suave */
+  z-index: 0; /* Fica atrás das labels */
+}
+
+/* Quando "Presencial" estiver selecionado, o slider vai para a esquerda */
+#presencial:checked ~ .caixa-opcoes .indicador-selecao {
+  left: 0;
+}
+
+/* Quando "Online" estiver selecionado, o slider vai para a direita */
+#online:checked ~ .caixa-opcoes .indicador-selecao {
+  left: 50%;
+}
+
+/* Quando uma opção estiver selecionada, o texto dela fica branco */
+#presencial:checked ~ .caixa-opcoes label[for="presencial"],
+#online:checked ~ .caixa-opcoes label[for="online"] {
+  color: #fff;
+}
+
+/* Tamanho dos ícones */
+.botao-opcao img {
+  width: 16px;
+  height: 16px;
+}
+
+.tema-personalizacao {
+  display: flex;
+  width: 560px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.tema {
+  display: flex;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 8px;
+  align-self: stretch;
+  flex-wrap: wrap;
+}
